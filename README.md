@@ -4,7 +4,7 @@
 
 # Selected projects
 
-Read the business rules in code, hear the world of a novel, or carry a project's memory across AI sessions.
+Read the business logic in code, hear the world of a novel, or carry a project's memory across AI sessions.
 
 ## 01 · [Code2KB Agent Toolkit](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit)
 
@@ -12,7 +12,7 @@ Read the business rules in code, hear the world of a novel, or carry a project's
 
 Give your existing AI coding assistant a module and a pinned revision. Code2KB helps it extract business logic, including workflows, conditions, and exceptions, and ties the resulting knowledge to source evidence. After review, the toolkit publishes a business edition for readers and Q&A systems, and an engineering edition with implementation details and source references. It prepares the knowledge; it doesn’t run the chatbot.
 
-[See a sample Q&A](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/blob/62f3012dc5380918efec38e4114e24e231a6e211/conformance/english/knowledge.md) · [Explore the toolkit](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit) · [Install v2.4.1](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/blob/ba141d1ec094947ef07f0cca4d85a1bc73aefa67/docs/plugin-installation.md#english) · [v2.4.1 release](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/releases/tag/v2.4.1)
+[See a sample Q&A](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/blob/62f3012dc5380918efec38e4114e24e231a6e211/conformance/english/knowledge.md) · [Explore the toolkit](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit) · [Install v2.5.1](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/releases/tag/v2.5.1)
 
 ## 02 · [Taleprism](https://github.com/Ethereal-Space-one/taleprism)
 
@@ -20,7 +20,7 @@ Give your existing AI coding assistant a module and a pinned revision. Code2KB h
 
 A local workbench for creating illustrated editions of fiction without rewriting the original text. Authors place illustrations, sound, and subtle motion at specific passages, then export a reader that opens in the browser without installation. In *Red Cliffs*, maps and allegiances unfold as you read; a brief soundscape brings wind to the passage where the flags stir.
 
-[Read *Red Cliffs* online](https://ethereal-space-one.github.io/taleprism/) · [Download *Last Light* (read or edit)](https://github.com/Ethereal-Space-one/taleprism/releases/download/v0.9.4/taleprism-last-light-work.zip) · [Archived *The Door Left Open* reader](https://github.com/Ethereal-Space-one/taleprism/releases/download/v0.9.2/taleprism-v0.9.2-the-door-left-open-reader.zip) · [Explore Taleprism](https://github.com/Ethereal-Space-one/taleprism)
+[Read *Red Cliffs* online](https://ethereal-space-one.github.io/taleprism/) · [Download *Last Light* (read or edit)](https://github.com/Ethereal-Space-one/taleprism/releases/download/v0.9.6/taleprism-last-light-work.zip) · [Archived *The Door Left Open* reader](https://github.com/Ethereal-Space-one/taleprism/releases/download/v0.9.2/taleprism-v0.9.2-the-door-left-open-reader.zip) · [Explore Taleprism](https://github.com/Ethereal-Space-one/taleprism)
 
 ## 03 · Context Almanac
 
@@ -44,7 +44,7 @@ Compare sources and save your judgement with citations.<br>
 <img src="profile-runbook.svg" width="72" align="right" alt="A path linking checkpoints to an evidence note">
 <strong>05 · <a href="https://github.com/Ethereal-Space-one/long-task-runbook">Long Task Runbook</a></strong><br>
 Hand off work and resume from verified checkpoints.<br>
-<a href="https://github.com/Ethereal-Space-one/long-task-runbook/blob/main/skills/long-task-runbook/SKILL.md">Read the skill</a> · <a href="https://github.com/Ethereal-Space-one/long-task-runbook/releases/tag/v0.2.0">Download</a>
+<a href="https://github.com/Ethereal-Space-one/long-task-runbook/blob/main/skills/long-task-runbook/SKILL.md">Read the skill</a> · <a href="https://github.com/Ethereal-Space-one/long-task-runbook/releases/tag/v0.4.0">Download</a>
 </td>
 </tr>
 </table>

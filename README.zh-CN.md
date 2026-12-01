@@ -12,7 +12,7 @@
 
 **把从源码中提取的业务逻辑，整理成可供机器人问答、也能回到源码核对的知识。** 编码助手负责提取和写作；Code2KB 检查证据与审核状态，再生成交付物。搜索索引和机器人部署仍由你决定。
 
-[看一份订单问答示例（英文）](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/blob/62f3012dc5380918efec38e4114e24e231a6e211/conformance/english/knowledge.md) · [查看工具包](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit) · [安装 v2.4.1](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/blob/ba141d1ec094947ef07f0cca4d85a1bc73aefa67/docs/plugin-installation.md#先选定你要的版本) · [v2.4.1 发布记录](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/releases/tag/v2.4.1)
+[看一份订单问答示例（英文）](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/blob/62f3012dc5380918efec38e4114e24e231a6e211/conformance/english/knowledge.md) · [查看工具包](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit) · [安装 v2.5.1](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/releases/tag/v2.5.1)
 
 ## 02 · [Taleprism](https://github.com/Ethereal-Space-one/taleprism)
 
@@ -20,7 +20,7 @@
 
 **原文一字不改，让读到的那一幕有自己的声音。** Taleprism 是本地制作台，也是一种不必安装的读本。地图和人物阵营随进度展开，图、短声景和局部动效只落在适合的段落。《赤壁》读到旗动能听见风，《留门》则把雨和经过巷口的车留在同一小段里。
 
-[在线读《赤壁》](https://ethereal-space-one.github.io/taleprism/) · [下载《末班灯》作品包（可读可编辑）](https://github.com/Ethereal-Space-one/taleprism/releases/download/v0.9.4/taleprism-last-light-work.zip) · [《留门》旧版读本](https://github.com/Ethereal-Space-one/taleprism/releases/download/v0.9.2/taleprism-v0.9.2-the-door-left-open-reader.zip) · [查看项目](https://github.com/Ethereal-Space-one/taleprism)
+[在线读《赤壁》](https://ethereal-space-one.github.io/taleprism/) · [下载《末班灯》作品包（可读可编辑）](https://github.com/Ethereal-Space-one/taleprism/releases/download/v0.9.6/taleprism-last-light-work.zip) · [《留门》旧版读本](https://github.com/Ethereal-Space-one/taleprism/releases/download/v0.9.2/taleprism-v0.9.2-the-door-left-open-reader.zip) · [查看项目](https://github.com/Ethereal-Space-one/taleprism)
 
 ## 03 · Context Almanac
 
@@ -44,7 +44,7 @@
 <img src="profile-runbook.svg" width="72" align="right" alt="检查点与证据笔记之间的连线">
 <strong>05 · <a href="https://github.com/Ethereal-Space-one/long-task-runbook">Long Task Runbook</a></strong><br>
 交接长任务，从核验过的检查点继续。<br>
-<a href="https://github.com/Ethereal-Space-one/long-task-runbook/blob/main/skills/long-task-runbook/SKILL.md">阅读 Skill</a> · <a href="https://github.com/Ethereal-Space-one/long-task-runbook/releases/tag/v0.2.0">下载</a>
+<a href="https://github.com/Ethereal-Space-one/long-task-runbook/blob/main/skills/long-task-runbook/SKILL.md">阅读 Skill</a> · <a href="https://github.com/Ethereal-Space-one/long-task-runbook/releases/tag/v0.4.0">下载</a>
 </td>
 </tr>
 </table>
