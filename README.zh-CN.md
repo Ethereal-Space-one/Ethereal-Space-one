@@ -30,21 +30,35 @@
 
 *私有试用中 · 不提供公开下载。*
 
-### 工作台上的其他项目
+## 工作台上的其他项目
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top">
+<td width="100%" valign="top">
 <img src="profile-grid.svg" width="72" align="right" alt="同一浏览器窗口中的两份资料">
 <strong>04 · <a href="https://github.com/Ethereal-Space-one/grid-browser">Grid Browser</a></strong><br>
 在原页之间比对资料，保存带出处的判断。<br>
 <a href="https://github.com/Ethereal-Space-one/grid-browser/blob/release/v0.2.1/docs/TRY_GRID_0.2.1.md">v0.2.1 源码预览</a> · <a href="https://github.com/Ethereal-Space-one/grid-browser/releases/tag/v0.2.0">v0.2.0 Apple 芯片下载</a> · <a href="https://github.com/Ethereal-Space-one/grid-browser/blob/main/PLAN.md">产品方向</a>
 </td>
+</tr>
+</table>
+
+## Agent 技能
+
+两个独立 Skill：一个帮 Agent 接着做，另一个让文档、产物和证据找得到。
+
+<table width="100%">
+<tr>
 <td width="50%" valign="top">
-<img src="profile-runbook.svg" width="72" align="right" alt="检查点与证据笔记之间的连线">
-<strong>05 · <a href="https://github.com/Ethereal-Space-one/long-task-runbook">Long Task Runbook</a></strong><br>
-交接长任务，从核验过的检查点继续。<br>
-<a href="https://github.com/Ethereal-Space-one/long-task-runbook/blob/main/skills/long-task-runbook/SKILL.md">阅读 Skill</a> · <a href="https://github.com/Ethereal-Space-one/long-task-runbook/releases/tag/v0.4.0">下载</a>
+<img src="profile-runbook.svg" width="72" align="right" alt="">
+<strong><a href="https://github.com/Ethereal-Space-one/long-task-runbook">Long Task Runbook</a></strong><br>
+从核验过的检查点接着做，明确下一步和停手点。<br>
+<a href="https://github.com/Ethereal-Space-one/long-task-runbook/blob/v0.4.0/skills/long-task-runbook/SKILL.md">阅读 Skill</a> · <a href="https://github.com/Ethereal-Space-one/long-task-runbook/releases/tag/v0.4.0">下载 v0.4.0</a>
+</td>
+<td width="50%" valign="top">
+<strong><a href="https://github.com/Ethereal-Space-one/agent-progress-wiki">Agent Progress Wiki</a></strong><br>
+把项目文档、产物和证据整理成便于人读、Agent 接手的 Wiki。<br>
+<a href="https://github.com/Ethereal-Space-one/agent-progress-wiki/blob/v0.2.0/skills/agent-progress-wiki/SKILL.md">阅读 Skill</a> · <a href="https://github.com/Ethereal-Space-one/agent-progress-wiki/releases/tag/v0.2.0">下载 v0.2.0</a>
 </td>
 </tr>
 </table>
