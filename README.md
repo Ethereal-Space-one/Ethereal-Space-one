@@ -30,21 +30,35 @@ A local workbench for creating illustrated editions of fiction without rewriting
 
 *Private preview · No public download.*
 
-### Also on the workbench
+## Also on the workbench
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top">
+<td width="100%" valign="top">
 <img src="profile-grid.svg" width="72" align="right" alt="Two sources in one browser window">
 <strong>04 · <a href="https://github.com/Ethereal-Space-one/grid-browser">Grid Browser</a></strong><br>
 Compare sources and save your judgement with citations.<br>
 <a href="https://github.com/Ethereal-Space-one/grid-browser/blob/release/v0.2.1/docs/TRY_GRID_0.2.1.md">v0.2.1 source preview</a> · <a href="https://github.com/Ethereal-Space-one/grid-browser/releases/tag/v0.2.0">v0.2.0 Apple silicon build</a> · <a href="https://github.com/Ethereal-Space-one/grid-browser/blob/main/PLAN.md">Product direction</a>
 </td>
+</tr>
+</table>
+
+## Agent Skills
+
+Two small skills for project continuity: one helps an agent resume work; the other keeps the project materials easy to find.
+
+<table width="100%">
+<tr>
 <td width="50%" valign="top">
-<img src="profile-runbook.svg" width="72" align="right" alt="A path linking checkpoints to an evidence note">
-<strong>05 · <a href="https://github.com/Ethereal-Space-one/long-task-runbook">Long Task Runbook</a></strong><br>
-Hand off work and resume from verified checkpoints.<br>
-<a href="https://github.com/Ethereal-Space-one/long-task-runbook/blob/main/skills/long-task-runbook/SKILL.md">Read the skill</a> · <a href="https://github.com/Ethereal-Space-one/long-task-runbook/releases/tag/v0.4.0">Download</a>
+<img src="profile-runbook.svg" width="72" align="right" alt="">
+<strong><a href="https://github.com/Ethereal-Space-one/long-task-runbook">Long Task Runbook</a></strong><br>
+Resume long tasks from verified checkpoints, with a clear stopping point.<br>
+<a href="https://github.com/Ethereal-Space-one/long-task-runbook/blob/v0.4.0/skills/long-task-runbook/SKILL.md">Read the skill</a> · <a href="https://github.com/Ethereal-Space-one/long-task-runbook/releases/tag/v0.4.0">Download v0.4.0</a>
+</td>
+<td width="50%" valign="top">
+<strong><a href="https://github.com/Ethereal-Space-one/agent-progress-wiki">Agent Progress Wiki</a></strong><br>
+Organize project docs, artifacts and evidence into a wiki that people and agents can pick up.<br>
+<a href="https://github.com/Ethereal-Space-one/agent-progress-wiki/blob/v0.2.0/skills/agent-progress-wiki/SKILL.md">Read the skill</a> · <a href="https://github.com/Ethereal-Space-one/agent-progress-wiki/releases/tag/v0.2.0">Download v0.2.0</a>
 </td>
 </tr>
 </table>
