@@ -12,7 +12,7 @@
 
 **把从源码中提取的业务逻辑，整理成可供机器人问答、也能回到源码核对的知识。** 编码助手负责提取和写作；Code2KB 检查证据与审核状态，再生成交付物。搜索索引和机器人部署仍由你决定。
 
-[看一份订单问答示例（英文）](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/blob/62f3012dc5380918efec38e4114e24e231a6e211/conformance/english/knowledge.md) · [查看工具包](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit) · [安装 v2.5.1](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/releases/tag/v2.5.1)
+[看一份订单问答示例（英文）](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/blob/62f3012dc5380918efec38e4114e24e231a6e211/conformance/english/knowledge.md) · [查看工具包](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit) · [安装 v2.6.0](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/releases/tag/v2.6.0)
 
 ## 02 · [Taleprism](https://github.com/Ethereal-Space-one/taleprism)
 
@@ -58,7 +58,7 @@
 <td width="50%" valign="top">
 <strong><a href="https://github.com/Ethereal-Space-one/agent-progress-wiki">Agent Progress Wiki</a></strong><br>
 把项目文档、产物和证据整理成便于人读、Agent 接手的 Wiki。<br>
-<a href="https://github.com/Ethereal-Space-one/agent-progress-wiki/blob/v0.2.0/skills/agent-progress-wiki/SKILL.md">阅读 Skill</a> · <a href="https://github.com/Ethereal-Space-one/agent-progress-wiki/releases/tag/v0.2.0">下载 v0.2.0</a>
+<a href="https://github.com/Ethereal-Space-one/agent-progress-wiki/blob/v0.2.1/skills/agent-progress-wiki/SKILL.md">阅读 Skill</a> · <a href="https://github.com/Ethereal-Space-one/agent-progress-wiki/releases/tag/v0.2.1">下载 v0.2.1</a>
 </td>
 </tr>
 </table>
