@@ -40,12 +40,31 @@
 **05 · [墨溪 · InkRill](https://github.com/Ethereal-Space-one/inkrill-wiki)**  
 自托管团队 Wiki。在网页里编辑，正文以 Markdown 保存在磁盘上，也能回看页面变更。[下载 v0.1.0](https://github.com/Ethereal-Space-one/inkrill-wiki/releases/tag/v0.1.0)
 
-## Agent Skills
+## Agent 技能
 
-<img src="profile-runbook.svg" width="72" align="right" alt="项目笔记上的检查点标记">
-
-- **[Long Task Runbook · v0.4.0](https://github.com/Ethereal-Space-one/long-task-runbook/releases/tag/v0.4.0)**：从验过的检查点接手长任务，知道还差哪一步、做到哪儿该停。
-- **[Agent Progress Wiki · v0.2.1](https://github.com/Ethereal-Space-one/agent-progress-wiki/releases/tag/v0.2.1)**：把项目文档、产物和证据整理成 Wiki，让人和 Agent 都能找到需要的材料。
-- **[Produce Interactive Deck · v0.1.0](https://github.com/Ethereal-Space-one/produce-interactive-deck/releases/tag/v0.1.0)**：规划、制作和复审互动 HTML 演示。主线简单，想看细节时再展开。
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<img src="profile-runbook.svg" width="72" align="right" alt="">
+<strong><a href="https://github.com/Ethereal-Space-one/long-task-runbook">Long Task Runbook</a></strong><br>
+从验过的检查点接手长任务，知道还差哪一步、做到哪儿该停。<br>
+<a href="https://github.com/Ethereal-Space-one/long-task-runbook/blob/v0.4.0/skills/long-task-runbook/SKILL.md">阅读 Skill</a> · <a href="https://github.com/Ethereal-Space-one/long-task-runbook/releases/tag/v0.4.0">下载 v0.4.0</a>
+</td>
+<td width="50%" valign="top">
+<img src="profile-wiki.svg" width="72" align="right" alt="">
+<strong><a href="https://github.com/Ethereal-Space-one/agent-progress-wiki">Agent Progress Wiki</a></strong><br>
+把项目文档、产物和证据整理成 Wiki，让人和 Agent 都能找到。<br>
+<a href="https://github.com/Ethereal-Space-one/agent-progress-wiki/blob/v0.2.1/skills/agent-progress-wiki/SKILL.md">阅读 Skill</a> · <a href="https://github.com/Ethereal-Space-one/agent-progress-wiki/releases/tag/v0.2.1">下载 v0.2.1</a>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<img src="profile-interactive-deck.svg" width="72" align="right" alt="">
+<strong><a href="https://github.com/Ethereal-Space-one/produce-interactive-deck">Produce Interactive Deck</a></strong><br>
+制作和复审互动 HTML 演示，主线清楚，细节按需展开。<br>
+<a href="https://github.com/Ethereal-Space-one/produce-interactive-deck/blob/v0.1.0/skills/produce-interactive-deck/SKILL.md">阅读 Skill</a> · <a href="https://github.com/Ethereal-Space-one/produce-interactive-deck/releases/tag/v0.1.0">下载 v0.1.0</a>
+</td>
+</tr>
+</table>
 
 [全部公开仓库](https://github.com/Ethereal-Space-one?tab=repositories)

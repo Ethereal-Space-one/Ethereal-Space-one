@@ -42,10 +42,29 @@ A self-hosted team wiki. Edit in the browser, retain Markdown on disk, and revis
 
 ## Agent Skills
 
-<img src="profile-runbook.svg" width="72" align="right" alt="A notebook checkpoint marker">
-
-- **[Long Task Runbook · v0.4.0](https://github.com/Ethereal-Space-one/long-task-runbook/releases/tag/v0.4.0)**: Resume a long task from what was verified and know where to stop.
-- **[Agent Progress Wiki · v0.2.1](https://github.com/Ethereal-Space-one/agent-progress-wiki/releases/tag/v0.2.1)**: Turn project documents, outputs and evidence into a wiki that people and Agents can find their way around.
-- **[Produce Interactive Deck · v0.1.0](https://github.com/Ethereal-Space-one/produce-interactive-deck/releases/tag/v0.1.0)**: Plan, build and review an interactive HTML deck. The main story stays easy to follow; supporting details can be opened when needed.
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<img src="profile-runbook.svg" width="72" align="right" alt="">
+<strong><a href="https://github.com/Ethereal-Space-one/long-task-runbook">Long Task Runbook</a></strong><br>
+Resume a long task from a verified checkpoint and know where to stop.<br>
+<a href="https://github.com/Ethereal-Space-one/long-task-runbook/blob/v0.4.0/skills/long-task-runbook/SKILL.md">Read the skill</a> · <a href="https://github.com/Ethereal-Space-one/long-task-runbook/releases/tag/v0.4.0">Download v0.4.0</a>
+</td>
+<td width="50%" valign="top">
+<img src="profile-wiki.svg" width="72" align="right" alt="">
+<strong><a href="https://github.com/Ethereal-Space-one/agent-progress-wiki">Agent Progress Wiki</a></strong><br>
+Keep project documents, outputs, and evidence easy to find.<br>
+<a href="https://github.com/Ethereal-Space-one/agent-progress-wiki/blob/v0.2.1/skills/agent-progress-wiki/SKILL.md">Read the skill</a> · <a href="https://github.com/Ethereal-Space-one/agent-progress-wiki/releases/tag/v0.2.1">Download v0.2.1</a>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<img src="profile-interactive-deck.svg" width="72" align="right" alt="">
+<strong><a href="https://github.com/Ethereal-Space-one/produce-interactive-deck">Produce Interactive Deck</a></strong><br>
+Build and review an interactive HTML deck with a clear main story and details on demand.<br>
+<a href="https://github.com/Ethereal-Space-one/produce-interactive-deck/blob/v0.1.0/skills/produce-interactive-deck/SKILL.md">Read the skill</a> · <a href="https://github.com/Ethereal-Space-one/produce-interactive-deck/releases/tag/v0.1.0">Download v0.1.0</a>
+</td>
+</tr>
+</table>
 
 [All public repositories](https://github.com/Ethereal-Space-one?tab=repositories)
