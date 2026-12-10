@@ -22,7 +22,15 @@
 
 [在线读《赤壁》](https://ethereal-space-one.github.io/taleprism/) · [下载《末班灯》作品包（可读可编辑）](https://github.com/Ethereal-Space-one/taleprism/releases/download/v0.9.6/taleprism-last-light-work.zip) · [《留门》旧版读本](https://github.com/Ethereal-Space-one/taleprism/releases/download/v0.9.2/taleprism-v0.9.2-the-door-left-open-reader.zip) · [查看项目](https://github.com/Ethereal-Space-one/taleprism)
 
-## 03 · Context Almanac
+## 03 · [墨溪 · InkRill](https://github.com/Ethereal-Space-one/inkrill-wiki)
+
+<img src="profile-inkrill.svg" width="896" alt="墨线串起 Markdown 文档、可视化编辑与版本记录">
+
+**把团队文档留在自己的服务器上。** 墨溪是一款自托管的 Markdown Wiki，可以在网页里编辑、搜索、对比和恢复版本，正文以 Markdown 保存在磁盘上。
+
+[查看项目](https://github.com/Ethereal-Space-one/inkrill-wiki) · [下载 v0.1.0](https://github.com/Ethereal-Space-one/inkrill-wiki/releases/tag/v0.1.0)
+
+## 04 · Context Almanac
 
 <img src="https://raw.githubusercontent.com/Ethereal-Space-one/Ethereal-Space-one/26e02db608ccc7f2c6002cec2d7630a4605a986c/profile-almanac.svg" width="896" alt="插画：两次 Agent 会话连到同一份项目档案，留下决定、下一步和原始出处。">
 
@@ -36,17 +44,9 @@
 <tr>
 <td width="100%" valign="top">
 <img src="profile-grid.svg" width="72" align="right" alt="同一浏览器窗口中的两份资料">
-<strong>04 · <a href="https://github.com/Ethereal-Space-one/grid-browser">Grid Browser</a></strong><br>
+<strong>05 · <a href="https://github.com/Ethereal-Space-one/grid-browser">Grid Browser</a></strong><br>
 在原页之间比对资料，保存带出处的判断。<br>
 <a href="https://github.com/Ethereal-Space-one/grid-browser/blob/v0.2.2/docs/TRY_GRID_0.2.2.md">v0.2.2 验收指南</a> · <a href="https://github.com/Ethereal-Space-one/grid-browser/releases/tag/v0.2.2">v0.2.2 Apple 芯片预发行</a> · <a href="https://github.com/Ethereal-Space-one/grid-browser/blob/main/PLAN.md">产品方向</a>
-</td>
-</tr>
-<tr>
-<td width="100%" valign="top">
-<img src="profile-inkrill.svg" width="72" align="right" alt="墨线串起两页文档和版本记录">
-<strong>05 · <a href="https://github.com/Ethereal-Space-one/inkrill-wiki">墨溪 · InkRill</a></strong><br>
-自托管的团队 Wiki。在网页里编辑、搜索、对比和恢复版本，正文以 Markdown 保存在自己的服务器上。<br>
-<a href="https://github.com/Ethereal-Space-one/inkrill-wiki">查看项目</a> · <a href="https://github.com/Ethereal-Space-one/inkrill-wiki/releases/tag/v0.1.0">下载 v0.1.0</a>
 </td>
 </tr>
 </table>
