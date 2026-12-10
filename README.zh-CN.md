@@ -41,6 +41,14 @@
 <a href="https://github.com/Ethereal-Space-one/grid-browser/blob/v0.2.2/docs/TRY_GRID_0.2.2.md">v0.2.2 验收指南</a> · <a href="https://github.com/Ethereal-Space-one/grid-browser/releases/tag/v0.2.2">v0.2.2 Apple 芯片预发行</a> · <a href="https://github.com/Ethereal-Space-one/grid-browser/blob/main/PLAN.md">产品方向</a>
 </td>
 </tr>
+<tr>
+<td width="100%" valign="top">
+<img src="profile-inkrill.svg" width="72" align="right" alt="墨线串起两页文档和版本记录">
+<strong>05 · <a href="https://github.com/Ethereal-Space-one/inkrill-wiki">墨溪 · InkRill</a></strong><br>
+自托管的团队 Wiki。在网页里编辑、搜索、对比和恢复版本，正文以 Markdown 保存在自己的服务器上。<br>
+<a href="https://github.com/Ethereal-Space-one/inkrill-wiki">查看项目</a> · <a href="https://github.com/Ethereal-Space-one/inkrill-wiki/releases/tag/v0.1.0">下载 v0.1.0</a>
+</td>
+</tr>
 </table>
 
 ## Agent 技能
