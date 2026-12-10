@@ -1,46 +1,51 @@
 <p align="right"><a href="README.md">English</a> · <strong>简体中文</strong></p>
 
-![Ethereal Space 沧浪 · 项目手记](profile-index.svg)
+![Ethereal Space 沧浪：一条墨线串起五个项目](profile-index.svg)
 
 # 精选作品
 
-读一部小说，沿源码核对一条规则，或接着做一个上次没做完的项目。
+从源码中读出业务逻辑，从小说里听见那一幕的声音，也让项目记忆跟得上一次次 AI 会话。
 
-## 01 · [Taleprism](https://github.com/Ethereal-Space-one/taleprism)
+## 01 · [Code2KB Agent Toolkit](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit)
 
-<img src="https://raw.githubusercontent.com/Ethereal-Space-one/Ethereal-Space-one/cd4bcc0a7ff7219ae6b605f24384e1e27165ba54/profile-taleprism.png" width="896" alt="Taleprism《赤壁》水墨插画，对应能听到风声的段落。">
+<img src="https://raw.githubusercontent.com/Ethereal-Space-one/Ethereal-Space-one/cd4bcc0a7ff7219ae6b605f24384e1e27165ba54/profile-code2kb.png" width="896" alt="从源码中提取可核验的业务知识：订单查询示例将区域限制连回原始依据。">
 
-保留小说原文，把插图、声音和局部动效放在叙事需要的段落里。《赤壁》里的地图和人物阵营随阅读进度展开，读到旗动时，可以听到那一阵风。
+**把从源码中提取的业务逻辑，整理成可供机器人问答、也能回到源码核对的知识。** 编码助手负责提取和写作；Code2KB 检查证据与审核状态，再生成交付物。复杂计算可以附上可复算的算式和边界算例。搜索索引和机器人部署仍由你决定。
 
-[在线读《赤壁》](https://ethereal-space-one.github.io/taleprism/) · [用自己的小说做读本 · v0.9.6](https://github.com/Ethereal-Space-one/taleprism/releases/tag/v0.9.6)
+[看一份订单问答示例（英文）](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/blob/62f3012dc5380918efec38e4114e24e231a6e211/conformance/english/knowledge.md) · [查看工具包](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit) · [安装 v2.6.0](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/releases/tag/v2.6.0)
 
-## 02 · Context Almanac
+## 02 · [Taleprism](https://github.com/Ethereal-Space-one/taleprism)
 
-<img src="https://raw.githubusercontent.com/Ethereal-Space-one/Ethereal-Space-one/26e02db608ccc7f2c6002cec2d7630a4605a986c/profile-almanac.svg" width="896" alt="两次 Agent 会话连到同一份项目档案，留下决定、下一步和原始出处。">
+<img src="https://raw.githubusercontent.com/Ethereal-Space-one/Ethereal-Space-one/cd4bcc0a7ff7219ae6b605f24384e1e27165ba54/profile-taleprism.png" width="896" alt="不改写小说原文的图文读本：《赤壁》水墨画，展示段落风声对应的场景。">
 
-给跨 AI 会话的项目留一份个人知识库。把决定、下一步和原始出处放在一起，开个新会话也能接着做。归档后的项目文件不必跟着原工作目录走。
+**原文一字不改，让读到的那一幕有自己的声音。** Taleprism 是本地制作台，也是一种不必安装的读本。地图和人物阵营随进度展开，图、短声景和局部动效只落在适合的段落。《赤壁》读到旗动能听见风，《留门》则把雨和经过巷口的车留在同一小段里。
+
+[在线读《赤壁》](https://ethereal-space-one.github.io/taleprism/) · [下载《末班灯》作品包（可读可编辑）](https://github.com/Ethereal-Space-one/taleprism/releases/download/v0.9.6/taleprism-last-light-work.zip) · [《留门》旧版读本](https://github.com/Ethereal-Space-one/taleprism/releases/download/v0.9.2/taleprism-v0.9.2-the-door-left-open-reader.zip) · [查看项目](https://github.com/Ethereal-Space-one/taleprism)
+
+## 03 · Context Almanac
+
+<img src="https://raw.githubusercontent.com/Ethereal-Space-one/Ethereal-Space-one/26e02db608ccc7f2c6002cec2d7630a4605a986c/profile-almanac.svg" width="896" alt="插画：两次 Agent 会话连到同一份项目档案，留下决定、下一步和原始出处。">
+
+**为跨 AI 会话的项目建一份个人知识库。** Context Almanac 把同一项目的对话归到一起，留下做过的决定、下一步和原始出处。换个会话，不用再靠一段旧摘要猜项目做到哪了。已归档的文件不依赖原工作目录。
 
 *私有试用中 · 不提供公开下载。*
 
-## 03 · [Code2KB Agent Toolkit](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit)
-
-<img src="https://raw.githubusercontent.com/Ethereal-Space-one/Ethereal-Space-one/cd4bcc0a7ff7219ae6b605f24384e1e27165ba54/profile-code2kb.png" width="896" alt="一份订单查询示例，把业务中的区域限制定位回源码。">
-
-从源码提取业务逻辑，整理成团队能查、机器人能用的知识。Agent 沿源码梳理流程、条件和例外；工具包校验证据与审核状态，再生成交付物。
-
-[从一个模块开始 · v2.6.0](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/releases/tag/v2.6.0) · [看一份有源码出处的示例（英文）](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/blob/62f3012dc5380918efec38e4114e24e231a6e211/conformance/english/knowledge.md)
-
 ## 工作台上的其他项目
 
+<table width="100%">
+<tr>
+<td width="100%" valign="top">
 <img src="profile-grid.svg" width="72" align="right" alt="同一浏览器窗口中的两份资料">
-
-**04 · [Grid Browser](https://github.com/Ethereal-Space-one/grid-browser)**  
-在网页原页之间比对资料，保存带出处的判断。[Apple 芯片开发者预览 · v0.2.2](https://github.com/Ethereal-Space-one/grid-browser/releases/tag/v0.2.2)
-
-**05 · [墨溪 · InkRill](https://github.com/Ethereal-Space-one/inkrill-wiki)**  
-自托管团队 Wiki。在网页里编辑，正文以 Markdown 保存在磁盘上，也能回看页面变更。[下载 v0.1.0](https://github.com/Ethereal-Space-one/inkrill-wiki/releases/tag/v0.1.0)
+<strong>04 · <a href="https://github.com/Ethereal-Space-one/grid-browser">Grid Browser</a></strong><br>
+在原页之间比对资料，保存带出处的判断。<br>
+<a href="https://github.com/Ethereal-Space-one/grid-browser/blob/v0.2.2/docs/TRY_GRID_0.2.2.md">v0.2.2 验收指南</a> · <a href="https://github.com/Ethereal-Space-one/grid-browser/releases/tag/v0.2.2">v0.2.2 Apple 芯片预发行</a> · <a href="https://github.com/Ethereal-Space-one/grid-browser/blob/main/PLAN.md">产品方向</a>
+</td>
+</tr>
+</table>
 
 ## Agent 技能
+
+已发布的 Skill，分别用于长任务接力、项目整理、互动演示和源码知识提取。
 
 <table width="100%">
 <tr>
@@ -58,13 +63,19 @@
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 <img src="profile-interactive-deck.svg" width="72" align="right" alt="">
 <strong><a href="https://github.com/Ethereal-Space-one/produce-interactive-deck">Produce Interactive Deck</a></strong><br>
 制作和复审互动 HTML 演示，主线清楚，细节按需展开。<br>
 <a href="https://github.com/Ethereal-Space-one/produce-interactive-deck/blob/v0.1.0/skills/produce-interactive-deck/SKILL.md">阅读 Skill</a> · <a href="https://github.com/Ethereal-Space-one/produce-interactive-deck/releases/tag/v0.1.0">下载 v0.1.0</a>
 </td>
+<td width="50%" valign="top">
+<img src="profile-code2kb-skill.svg" width="72" align="right" alt="">
+<strong><a href="https://github.com/Ethereal-Space-one/code2kb-agent-toolkit">Code2KB · Extract App Knowledge</a></strong><br>
+从源码提取业务逻辑，保留可核对的证据和算例。<br>
+<a href="https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/blob/v2.6.0/skills/extract-app-knowledge/SKILL.md">阅读 Skill</a> · <a href="https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/releases/tag/v2.6.0">获取工具包 v2.6.0</a>
+</td>
 </tr>
 </table>
 
-[全部公开仓库](https://github.com/Ethereal-Space-one?tab=repositories)
+[全部公开仓库](https://github.com/Ethereal-Space-one?tab=repositories) · [本页源码](https://github.com/Ethereal-Space-one/Ethereal-Space-one)
