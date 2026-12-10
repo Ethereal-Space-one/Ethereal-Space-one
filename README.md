@@ -22,7 +22,15 @@ A local workbench for creating illustrated editions of fiction without rewriting
 
 [Read *Red Cliffs* online](https://ethereal-space-one.github.io/taleprism/) · [Download *Last Light* (read or edit)](https://github.com/Ethereal-Space-one/taleprism/releases/download/v0.9.6/taleprism-last-light-work.zip) · [Archived *The Door Left Open* reader](https://github.com/Ethereal-Space-one/taleprism/releases/download/v0.9.2/taleprism-v0.9.2-the-door-left-open-reader.zip) · [Explore Taleprism](https://github.com/Ethereal-Space-one/taleprism)
 
-## 03 · Context Almanac
+## 03 · [InkRill Wiki](https://github.com/Ethereal-Space-one/inkrill-wiki)
+
+<img src="profile-inkrill.svg" width="896" alt="An ink stream joins Markdown documents, visual editing, and revision history">
+
+**Keep team documentation on your own server.** InkRill is a self-hosted Markdown wiki for editing and searching in the browser, comparing changes, and restoring earlier revisions. The source documents stay on disk as Markdown.
+
+[Explore InkRill](https://github.com/Ethereal-Space-one/inkrill-wiki) · [Download v0.1.0](https://github.com/Ethereal-Space-one/inkrill-wiki/releases/tag/v0.1.0)
+
+## 04 · Context Almanac
 
 <img src="https://raw.githubusercontent.com/Ethereal-Space-one/Ethereal-Space-one/26e02db608ccc7f2c6002cec2d7630a4605a986c/profile-almanac.svg" width="896" alt="An illustration of two agent sessions linked to a project record that keeps the decision, next step, and original source.">
 
@@ -36,17 +44,9 @@ A local workbench for creating illustrated editions of fiction without rewriting
 <tr>
 <td width="100%" valign="top">
 <img src="profile-grid.svg" width="72" align="right" alt="Two sources in one browser window">
-<strong>04 · <a href="https://github.com/Ethereal-Space-one/grid-browser">Grid Browser</a></strong><br>
+<strong>05 · <a href="https://github.com/Ethereal-Space-one/grid-browser">Grid Browser</a></strong><br>
 Compare sources and save your judgement with citations.<br>
 <a href="https://github.com/Ethereal-Space-one/grid-browser/blob/v0.2.2/docs/TRY_GRID_0.2.2.md">v0.2.2 preview guide</a> · <a href="https://github.com/Ethereal-Space-one/grid-browser/releases/tag/v0.2.2">v0.2.2 Apple silicon prerelease</a> · <a href="https://github.com/Ethereal-Space-one/grid-browser/blob/main/PLAN.md">Product direction</a>
-</td>
-</tr>
-<tr>
-<td width="100%" valign="top">
-<img src="profile-inkrill.svg" width="72" align="right" alt="Two document pages joined by an ink stream and a revision timeline">
-<strong>05 · <a href="https://github.com/Ethereal-Space-one/inkrill-wiki">InkRill Wiki</a></strong><br>
-A self-hosted team wiki. Edit and search in the browser, compare and restore revisions, and keep the source documents as Markdown on your own server.<br>
-<a href="https://github.com/Ethereal-Space-one/inkrill-wiki">Explore InkRill</a> · <a href="https://github.com/Ethereal-Space-one/inkrill-wiki/releases/tag/v0.1.0">Download v0.1.0</a>
 </td>
 </tr>
 </table>
