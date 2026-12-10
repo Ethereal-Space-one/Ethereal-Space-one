@@ -1,6 +1,6 @@
 <p align="right"><a href="README.md">English</a> · <strong>简体中文</strong></p>
 
-![Ethereal Space 沧浪：一条墨线串起五个项目](profile-index.svg)
+<img src="assets/profile/notebook.svg" width="896" alt="宣纸上渐隐的墨色轨迹与一轮淡月">
 
 # 精选作品
 
@@ -8,7 +8,7 @@
 
 ## 01 · [Code2KB Agent Toolkit](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit)
 
-<img src="https://raw.githubusercontent.com/Ethereal-Space-one/Ethereal-Space-one/cd4bcc0a7ff7219ae6b605f24384e1e27165ba54/profile-code2kb.png" width="896" alt="从源码中提取可核验的业务知识：订单查询示例将区域限制连回原始依据。">
+<img src="assets/profile/code2kb.jpg" width="896" alt="几条证据纸签收束在一道深色墨痕旁">
 
 **把从源码中提取的业务逻辑，整理成可供机器人问答、也能回到源码核对的知识。** 编码助手负责提取和写作；Code2KB 检查证据与审核状态，再生成交付物。复杂计算可以附上可复算的算式和边界算例。搜索索引和机器人部署仍由你决定。
 
@@ -16,15 +16,23 @@
 
 ## 02 · [Taleprism](https://github.com/Ethereal-Space-one/taleprism)
 
-<img src="https://raw.githubusercontent.com/Ethereal-Space-one/Ethereal-Space-one/cd4bcc0a7ff7219ae6b605f24384e1e27165ba54/profile-taleprism.png" width="896" alt="不改写小说原文的图文读本：《赤壁》水墨画，展示段落风声对应的场景。">
+<img src="assets/profile/taleprism.jpg" width="896" alt="宣纸水墨里的赤壁与江雾中的帆船">
 
 **原文一字不改，让读到的那一幕有自己的声音。** Taleprism 是本地制作台，也是一种不必安装的读本。地图和人物阵营随进度展开，图、短声景和局部动效只落在适合的段落。《赤壁》读到旗动能听见风，《留门》则把雨和经过巷口的车留在同一小段里。
 
 [在线读《赤壁》](https://ethereal-space-one.github.io/taleprism/) · [下载《末班灯》作品包（可读可编辑）](https://github.com/Ethereal-Space-one/taleprism/releases/download/v0.9.6/taleprism-last-light-work.zip) · [《留门》旧版读本](https://github.com/Ethereal-Space-one/taleprism/releases/download/v0.9.2/taleprism-v0.9.2-the-door-left-open-reader.zip) · [查看项目](https://github.com/Ethereal-Space-one/taleprism)
 
-## 03 · Context Almanac
+## 03 · [墨溪 · InkRill](https://github.com/Ethereal-Space-one/inkrill-wiki)
 
-<img src="https://raw.githubusercontent.com/Ethereal-Space-one/Ethereal-Space-one/26e02db608ccc7f2c6002cec2d7630a4605a986c/profile-almanac.svg" width="896" alt="插画：两次 Agent 会话连到同一份项目档案，留下决定、下一步和原始出处。">
+<img src="profile-inkrill.jpg" width="896" alt="墨迹像溪流一样穿过宣纸，右侧是叠放的纸页和靛蓝书签">
+
+**把团队文档留在自己的服务器上。** 墨溪是一款自托管的 Markdown Wiki，可以在网页里编辑、搜索、对比和恢复版本，正文以 Markdown 保存在磁盘上。
+
+[查看项目](https://github.com/Ethereal-Space-one/inkrill-wiki) · [下载 v0.1.0](https://github.com/Ethereal-Space-one/inkrill-wiki/releases/tag/v0.1.0)
+
+## 04 · Context Almanac
+
+<img src="assets/profile/almanac.jpg" width="896" alt="层叠的纸本档案与一枚深蓝线签">
 
 **为跨 AI 会话的项目建一份个人知识库。** Context Almanac 把同一项目的对话归到一起，留下做过的决定、下一步和原始出处。换个会话，不用再靠一段旧摘要猜项目做到哪了。已归档的文件不依赖原工作目录。
 
@@ -35,8 +43,8 @@
 <table width="100%">
 <tr>
 <td width="100%" valign="top">
-<img src="profile-grid.svg" width="72" align="right" alt="同一浏览器窗口中的两份资料">
-<strong>04 · <a href="https://github.com/Ethereal-Space-one/grid-browser">Grid Browser</a></strong><br>
+<img src="assets/profile/grid.jpg" width="72" align="right" alt="两页带有不同墨迹的纸">
+<strong>05 · <a href="https://github.com/Ethereal-Space-one/grid-browser">Grid Browser</a></strong><br>
 在原页之间比对资料，保存带出处的判断。<br>
 <a href="https://github.com/Ethereal-Space-one/grid-browser/blob/v0.2.2/docs/TRY_GRID_0.2.2.md">v0.2.2 验收指南</a> · <a href="https://github.com/Ethereal-Space-one/grid-browser/releases/tag/v0.2.2">v0.2.2 Apple 芯片预发行</a> · <a href="https://github.com/Ethereal-Space-one/grid-browser/blob/main/PLAN.md">产品方向</a>
 </td>
@@ -50,13 +58,13 @@
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
-<img src="profile-runbook.svg" width="72" align="right" alt="">
+<img src="assets/profile/runbook.jpg" width="72" align="right" alt="">
 <strong><a href="https://github.com/Ethereal-Space-one/long-task-runbook">Long Task Runbook</a></strong><br>
 从验过的检查点接手长任务，知道还差哪一步、做到哪儿该停。<br>
 <a href="https://github.com/Ethereal-Space-one/long-task-runbook/blob/v0.4.0/skills/long-task-runbook/SKILL.md">阅读 Skill</a> · <a href="https://github.com/Ethereal-Space-one/long-task-runbook/releases/tag/v0.4.0">下载 v0.4.0</a>
 </td>
 <td width="50%" valign="top">
-<img src="profile-wiki.svg" width="72" align="right" alt="">
+<img src="assets/profile/wiki.jpg" width="72" align="right" alt="">
 <strong><a href="https://github.com/Ethereal-Space-one/agent-progress-wiki">Agent Progress Wiki</a></strong><br>
 把项目文档、产物和证据整理成 Wiki，让人和 Agent 都能找到。<br>
 <a href="https://github.com/Ethereal-Space-one/agent-progress-wiki/blob/v0.2.1/skills/agent-progress-wiki/SKILL.md">阅读 Skill</a> · <a href="https://github.com/Ethereal-Space-one/agent-progress-wiki/releases/tag/v0.2.1">下载 v0.2.1</a>
@@ -64,7 +72,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="profile-interactive-deck.svg" width="72" align="right" alt="">
+<img src="assets/profile/interactive-deck.jpg" width="72" align="right" alt="">
 <strong><a href="https://github.com/Ethereal-Space-one/produce-interactive-deck">Produce Interactive Deck</a></strong><br>
 制作和复审互动 HTML 演示，主线清楚，细节按需展开。<br>
 <a href="https://github.com/Ethereal-Space-one/produce-interactive-deck/blob/v0.1.0/skills/produce-interactive-deck/SKILL.md">阅读 Skill</a> · <a href="https://github.com/Ethereal-Space-one/produce-interactive-deck/releases/tag/v0.1.0">下载 v0.1.0</a>
