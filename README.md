@@ -12,7 +12,7 @@ Read the business logic in code, hear the world of a novel, or carry a project's
 
 Give your existing AI coding assistant a module and a pinned revision. Code2KB helps it extract business logic, including workflows, conditions, and exceptions, and ties the resulting knowledge to source evidence. After review, the toolkit publishes a business edition for readers and Q&A systems, and an engineering edition with implementation details and source references. Formulas and boundary examples make calculation rules checkable. It prepares the knowledge; it doesn’t run the chatbot.
 
-[See a sample Q&A](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/blob/62f3012dc5380918efec38e4114e24e231a6e211/conformance/english/knowledge.md) · [Explore the toolkit](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit) · [Install v2.6.0](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/releases/tag/v2.6.0)
+[See a sample Q&A](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/blob/62f3012dc5380918efec38e4114e24e231a6e211/conformance/english/knowledge.md) · [Explore the toolkit](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit) · [Install v2.6.0](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/releases/tag/v2.6.0) · [Read the built-in Extract App Knowledge skill](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/blob/v2.6.0/skills/extract-app-knowledge/SKILL.md)
 
 ## 02 · [Taleprism](https://github.com/Ethereal-Space-one/taleprism)
 
@@ -45,7 +45,7 @@ Compare sources and save your judgement with citations.<br>
 
 ## Agent Skills
 
-Released skills for task handoffs, project documentation, interactive decks, and extracting knowledge from code.
+Independently released skills for task handoffs, project documentation, and interactive decks.
 
 <table width="100%">
 <tr>
@@ -68,12 +68,6 @@ Keep project documents, outputs, and evidence easy to find.<br>
 <strong><a href="https://github.com/Ethereal-Space-one/produce-interactive-deck">Produce Interactive Deck</a></strong><br>
 Build and review an interactive HTML deck with a clear main story and details on demand.<br>
 <a href="https://github.com/Ethereal-Space-one/produce-interactive-deck/blob/v0.1.0/skills/produce-interactive-deck/SKILL.md">Read the skill</a> · <a href="https://github.com/Ethereal-Space-one/produce-interactive-deck/releases/tag/v0.1.0">Download v0.1.0</a>
-</td>
-<td width="50%" valign="top">
-<img src="profile-code2kb-skill.svg" width="72" align="right" alt="">
-<strong><a href="https://github.com/Ethereal-Space-one/code2kb-agent-toolkit">Code2KB · Extract App Knowledge</a></strong><br>
-Extract business logic from source code with checkable evidence and examples.<br>
-<a href="https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/blob/v2.6.0/skills/extract-app-knowledge/SKILL.md">Read the skill</a> · <a href="https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/releases/tag/v2.6.0">Get the toolkit v2.6.0</a>
 </td>
 </tr>
 </table>
