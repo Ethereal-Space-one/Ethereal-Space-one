@@ -1,6 +1,6 @@
 <p align="right"><strong>English</strong> · <a href="README.zh-CN.md">简体中文</a></p>
 
-<img src="assets/profile/notebook.svg" width="896" alt="An open paper notebook with a sweeping ink mark">
+<img src="assets/profile/notebook.svg" width="896" alt="An ink orbit and a pale moon on ivory paper">
 
 # Selected projects
 

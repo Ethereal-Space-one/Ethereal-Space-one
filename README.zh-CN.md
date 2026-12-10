@@ -1,6 +1,6 @@
 <p align="right"><a href="README.md">English</a> · <strong>简体中文</strong></p>
 
-<img src="assets/profile/notebook.svg" width="896" alt="展开的宣纸书册与一道墨痕">
+<img src="assets/profile/notebook.svg" width="896" alt="宣纸上渐隐的墨色轨迹与一轮淡月">
 
 # 精选作品
 
