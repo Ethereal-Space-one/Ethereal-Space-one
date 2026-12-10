@@ -24,7 +24,7 @@ A local workbench for creating illustrated editions of fiction without rewriting
 
 ## 03 · [InkRill Wiki](https://github.com/Ethereal-Space-one/inkrill-wiki)
 
-<img src="profile-inkrill.svg" width="896" alt="An ink stream joins Markdown documents, visual editing, and revision history">
+<img src="profile-inkrill.jpg" width="896" alt="A stream of ink crosses textured paper beside loose sheets and an indigo bookmark">
 
 **Keep team documentation on your own server.** InkRill is a self-hosted Markdown wiki for editing and searching in the browser, comparing changes, and restoring earlier revisions. The source documents stay on disk as Markdown.
 

@@ -24,7 +24,7 @@
 
 ## 03 · [墨溪 · InkRill](https://github.com/Ethereal-Space-one/inkrill-wiki)
 
-<img src="profile-inkrill.svg" width="896" alt="墨线串起 Markdown 文档、可视化编辑与版本记录">
+<img src="profile-inkrill.jpg" width="896" alt="墨迹像溪流一样穿过宣纸，右侧是叠放的纸页和靛蓝书签">
 
 **把团队文档留在自己的服务器上。** 墨溪是一款自托管的 Markdown Wiki，可以在网页里编辑、搜索、对比和恢复版本，正文以 Markdown 保存在磁盘上。
 
