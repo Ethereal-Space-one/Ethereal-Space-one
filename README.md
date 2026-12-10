@@ -41,6 +41,14 @@ Compare sources and save your judgement with citations.<br>
 <a href="https://github.com/Ethereal-Space-one/grid-browser/blob/v0.2.2/docs/TRY_GRID_0.2.2.md">v0.2.2 preview guide</a> · <a href="https://github.com/Ethereal-Space-one/grid-browser/releases/tag/v0.2.2">v0.2.2 Apple silicon prerelease</a> · <a href="https://github.com/Ethereal-Space-one/grid-browser/blob/main/PLAN.md">Product direction</a>
 </td>
 </tr>
+<tr>
+<td width="100%" valign="top">
+<img src="profile-inkrill.svg" width="72" align="right" alt="Two document pages joined by an ink stream and a revision timeline">
+<strong>05 · <a href="https://github.com/Ethereal-Space-one/inkrill-wiki">InkRill Wiki</a></strong><br>
+A self-hosted team wiki. Edit and search in the browser, compare and restore revisions, and keep the source documents as Markdown on your own server.<br>
+<a href="https://github.com/Ethereal-Space-one/inkrill-wiki">Explore InkRill</a> · <a href="https://github.com/Ethereal-Space-one/inkrill-wiki/releases/tag/v0.1.0">Download v0.1.0</a>
+</td>
+</tr>
 </table>
 
 ## Agent Skills
