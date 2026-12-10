@@ -12,7 +12,7 @@
 
 **把从源码中提取的业务逻辑，整理成可供机器人问答、也能回到源码核对的知识。** 编码助手负责提取和写作；Code2KB 检查证据与审核状态，再生成交付物。复杂计算可以附上可复算的算式和边界算例。搜索索引和机器人部署仍由你决定。
 
-[看一份订单问答示例（英文）](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/blob/62f3012dc5380918efec38e4114e24e231a6e211/conformance/english/knowledge.md) · [查看工具包](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit) · [安装 v2.6.0](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/releases/tag/v2.6.0)
+[看一份订单问答示例（英文）](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/blob/62f3012dc5380918efec38e4114e24e231a6e211/conformance/english/knowledge.md) · [查看工具包](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit) · [安装 v2.6.0](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/releases/tag/v2.6.0) · [阅读内置 Skill：Extract App Knowledge](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/blob/v2.6.0/skills/extract-app-knowledge/SKILL.md)
 
 ## 02 · [Taleprism](https://github.com/Ethereal-Space-one/taleprism)
 
@@ -45,7 +45,7 @@
 
 ## Agent 技能
 
-已发布的 Skill，分别用于长任务接力、项目整理、互动演示和源码知识提取。
+独立发布的 Skills，分别用于长任务接力、项目整理和互动演示。
 
 <table width="100%">
 <tr>
@@ -68,12 +68,6 @@
 <strong><a href="https://github.com/Ethereal-Space-one/produce-interactive-deck">Produce Interactive Deck</a></strong><br>
 制作和复审互动 HTML 演示，主线清楚，细节按需展开。<br>
 <a href="https://github.com/Ethereal-Space-one/produce-interactive-deck/blob/v0.1.0/skills/produce-interactive-deck/SKILL.md">阅读 Skill</a> · <a href="https://github.com/Ethereal-Space-one/produce-interactive-deck/releases/tag/v0.1.0">下载 v0.1.0</a>
-</td>
-<td width="50%" valign="top">
-<img src="profile-code2kb-skill.svg" width="72" align="right" alt="">
-<strong><a href="https://github.com/Ethereal-Space-one/code2kb-agent-toolkit">Code2KB · Extract App Knowledge</a></strong><br>
-从源码提取业务逻辑，保留可核对的证据和算例。<br>
-<a href="https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/blob/v2.6.0/skills/extract-app-knowledge/SKILL.md">阅读 Skill</a> · <a href="https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/releases/tag/v2.6.0">获取工具包 v2.6.0</a>
 </td>
 </tr>
 </table>
