@@ -20,7 +20,7 @@ Give your existing AI coding assistant a module and a pinned revision. Code2KB h
 
 A local workbench for creating illustrated editions of fiction without rewriting the original text. Authors place illustrations, sound, and subtle motion at specific passages, then export a reader that opens in the browser without installation. In *Red Cliffs*, maps and allegiances unfold as you read; a brief soundscape brings wind to the passage where the flags stir.
 
-[Read *Red Cliffs* online](https://ethereal-space-one.github.io/taleprism/) · [Download *Last Light* (read or edit)](https://github.com/Ethereal-Space-one/taleprism/releases/download/v0.9.6/taleprism-last-light-work.zip) · [Archived *The Door Left Open* reader](https://github.com/Ethereal-Space-one/taleprism/releases/download/v0.9.2/taleprism-v0.9.2-the-door-left-open-reader.zip) · [Explore Taleprism](https://github.com/Ethereal-Space-one/taleprism)
+[Read *Red Cliffs* online](https://ethereal-space-one.github.io/taleprism/) · [Download *Last Light* (read or edit)](https://github.com/Ethereal-Space-one/taleprism/releases/download/v0.9.7/taleprism-last-light-work.zip) · [Archived *The Door Left Open* reader](https://github.com/Ethereal-Space-one/taleprism/releases/download/v0.9.2/taleprism-v0.9.2-the-door-left-open-reader.zip) · [Explore Taleprism](https://github.com/Ethereal-Space-one/taleprism)
 
 ## 03 · [InkRill Wiki](https://github.com/Ethereal-Space-one/inkrill-wiki)
 
@@ -28,7 +28,7 @@ A local workbench for creating illustrated editions of fiction without rewriting
 
 **Keep team documentation on your own server.** InkRill is a self-hosted Markdown wiki for editing and searching in the browser, comparing changes, and restoring earlier revisions. The source documents stay on disk as Markdown.
 
-[Explore InkRill](https://github.com/Ethereal-Space-one/inkrill-wiki) · [Download v0.1.0](https://github.com/Ethereal-Space-one/inkrill-wiki/releases/tag/v0.1.0)
+[Explore InkRill](https://github.com/Ethereal-Space-one/inkrill-wiki) · [Download v0.2.1](https://github.com/Ethereal-Space-one/inkrill-wiki/releases/tag/v0.2.1)
 
 ## 04 · Context Almanac
 
@@ -46,7 +46,7 @@ A local workbench for creating illustrated editions of fiction without rewriting
 <img src="assets/profile/grid.jpg" width="72" align="right" alt="Two overlapping sheets with different ink marks">
 <strong>05 · <a href="https://github.com/Ethereal-Space-one/grid-browser">Grid Browser</a></strong><br>
 Compare sources and save your judgement with citations.<br>
-<a href="https://github.com/Ethereal-Space-one/grid-browser/blob/v0.2.2/docs/TRY_GRID_0.2.2.md">v0.2.2 preview guide</a> · <a href="https://github.com/Ethereal-Space-one/grid-browser/releases/tag/v0.2.2">v0.2.2 Apple silicon prerelease</a> · <a href="https://github.com/Ethereal-Space-one/grid-browser/blob/main/PLAN.md">Product direction</a>
+<a href="https://github.com/Ethereal-Space-one/grid-browser/blob/v0.2.3/docs/TRY_GRID_0.2.3.md">v0.2.3 preview guide</a> · <a href="https://github.com/Ethereal-Space-one/grid-browser/releases/tag/v0.2.3">v0.2.3 Apple silicon prerelease</a> · <a href="https://github.com/Ethereal-Space-one/grid-browser/blob/main/PLAN.md">Product direction</a>
 </td>
 </tr>
 </table>
