@@ -12,7 +12,7 @@ Read the business logic in code, hear the world of a novel, or carry a project's
 
 Give your existing AI coding assistant a module and a pinned revision. Code2KB helps it extract business logic, including workflows, conditions, and exceptions, and ties the resulting knowledge to source evidence. After review, the toolkit publishes a business edition for readers and Q&A systems, and an engineering edition with implementation details and source references. Formulas and boundary examples make calculation rules checkable. It prepares the knowledge; it doesn’t run the chatbot.
 
-[See a sample Q&A](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/blob/62f3012dc5380918efec38e4114e24e231a6e211/conformance/english/knowledge.md) · [Explore the toolkit](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit) · [Install v2.6.0](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/releases/tag/v2.6.0) · [Read the built-in Extract App Knowledge skill](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/blob/v2.6.0/skills/extract-app-knowledge/SKILL.md)
+[See a sample Q&A](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/blob/62f3012dc5380918efec38e4114e24e231a6e211/conformance/english/knowledge.md) · [Explore the toolkit](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit) · [Install v2.6.1](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/releases/tag/v2.6.1) · [Read the built-in Extract App Knowledge skill](https://github.com/Ethereal-Space-one/code2kb-agent-toolkit/blob/v2.6.1/skills/extract-app-knowledge/SKILL.md)
 
 ## 02 · [Taleprism](https://github.com/Ethereal-Space-one/taleprism)
 
