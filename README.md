@@ -67,7 +67,7 @@ Resume a long task from a verified checkpoint and know where to stop.<br>
 <img src="assets/profile/wiki.jpg" width="72" align="right" alt="">
 <strong><a href="https://github.com/Ethereal-Space-one/agent-progress-wiki">Agent Progress Wiki</a></strong><br>
 Keep project documents, outputs, and evidence easy to find.<br>
-<a href="https://github.com/Ethereal-Space-one/agent-progress-wiki/blob/v0.2.1/skills/agent-progress-wiki/SKILL.md">Read the skill</a> · <a href="https://github.com/Ethereal-Space-one/agent-progress-wiki/releases/tag/v0.2.1">Download v0.2.1</a>
+<a href="https://github.com/Ethereal-Space-one/agent-progress-wiki/blob/v0.3.0/skills/agent-progress-wiki/SKILL.md">Read the skill</a> · <a href="https://github.com/Ethereal-Space-one/agent-progress-wiki/releases/tag/v0.3.0">Download v0.3.0</a>
 </td>
 </tr>
 <tr>
@@ -75,7 +75,7 @@ Keep project documents, outputs, and evidence easy to find.<br>
 <img src="assets/profile/interactive-deck.jpg" width="72" align="right" alt="">
 <strong><a href="https://github.com/Ethereal-Space-one/produce-interactive-deck">Produce Interactive Deck</a></strong><br>
 Build and review an interactive HTML deck with a clear main story and details on demand.<br>
-<a href="https://github.com/Ethereal-Space-one/produce-interactive-deck/blob/v0.1.0/skills/produce-interactive-deck/SKILL.md">Read the skill</a> · <a href="https://github.com/Ethereal-Space-one/produce-interactive-deck/releases/tag/v0.1.0">Download v0.1.0</a>
+<a href="https://github.com/Ethereal-Space-one/produce-interactive-deck/blob/v0.1.1/skills/produce-interactive-deck/SKILL.md">Read the skill</a> · <a href="https://github.com/Ethereal-Space-one/produce-interactive-deck/releases/tag/v0.1.1">Download v0.1.1</a>
 </td>
 </tr>
 </table>

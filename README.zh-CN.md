@@ -67,7 +67,7 @@
 <img src="assets/profile/wiki.jpg" width="72" align="right" alt="">
 <strong><a href="https://github.com/Ethereal-Space-one/agent-progress-wiki">Agent Progress Wiki</a></strong><br>
 把项目文档、产物和证据整理成 Wiki，让人和 Agent 都能找到。<br>
-<a href="https://github.com/Ethereal-Space-one/agent-progress-wiki/blob/v0.2.1/skills/agent-progress-wiki/SKILL.md">阅读 Skill</a> · <a href="https://github.com/Ethereal-Space-one/agent-progress-wiki/releases/tag/v0.2.1">下载 v0.2.1</a>
+<a href="https://github.com/Ethereal-Space-one/agent-progress-wiki/blob/v0.3.0/skills/agent-progress-wiki/SKILL.md">阅读 Skill</a> · <a href="https://github.com/Ethereal-Space-one/agent-progress-wiki/releases/tag/v0.3.0">下载 v0.3.0</a>
 </td>
 </tr>
 <tr>
@@ -75,7 +75,7 @@
 <img src="assets/profile/interactive-deck.jpg" width="72" align="right" alt="">
 <strong><a href="https://github.com/Ethereal-Space-one/produce-interactive-deck">Produce Interactive Deck</a></strong><br>
 制作和复审互动 HTML 演示，主线清楚，细节按需展开。<br>
-<a href="https://github.com/Ethereal-Space-one/produce-interactive-deck/blob/v0.1.0/skills/produce-interactive-deck/SKILL.md">阅读 Skill</a> · <a href="https://github.com/Ethereal-Space-one/produce-interactive-deck/releases/tag/v0.1.0">下载 v0.1.0</a>
+<a href="https://github.com/Ethereal-Space-one/produce-interactive-deck/blob/v0.1.1/skills/produce-interactive-deck/SKILL.md">阅读 Skill</a> · <a href="https://github.com/Ethereal-Space-one/produce-interactive-deck/releases/tag/v0.1.1">下载 v0.1.1</a>
 </td>
 </tr>
 </table>
