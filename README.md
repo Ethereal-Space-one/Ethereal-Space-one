@@ -44,9 +44,9 @@ A local workbench for creating illustrated editions of fiction without rewriting
 <tr>
 <td width="100%" valign="top">
 <img src="assets/profile/grid.jpg" width="72" align="right" alt="Two overlapping sheets with different ink marks">
-<strong>05 · <a href="https://github.com/Ethereal-Space-one/grid-browser">Grid Browser</a></strong><br>
-Compare sources and save your judgement with citations.<br>
-<a href="https://github.com/Ethereal-Space-one/grid-browser/blob/v0.2.3/docs/TRY_GRID_0.2.3.md">v0.2.3 preview guide</a> · <a href="https://github.com/Ethereal-Space-one/grid-browser/releases/tag/v0.2.3">v0.2.3 Apple silicon prerelease</a> · <a href="https://github.com/Ethereal-Space-one/grid-browser/blob/main/PLAN.md">Product direction</a>
+<strong>05 · <a href="https://github.com/Ethereal-Space-one/grid-browser">Grid Explore</a></strong><br>
+Search for sources, read the originals, and choose what to look up next.<br>
+<a href="https://github.com/Ethereal-Space-one/grid-browser/blob/v0.3.0-explore.1/prototypes/electron-m0/README.explore.md">Source-run guide</a> · <a href="https://github.com/Ethereal-Space-one/grid-browser/releases/tag/v0.3.0-explore.1">Apple Silicon preview</a> · <a href="https://github.com/Ethereal-Space-one/grid-browser/tree/explore">Active development</a>
 </td>
 </tr>
 </table>
