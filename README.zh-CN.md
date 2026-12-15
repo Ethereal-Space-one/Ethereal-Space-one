@@ -44,9 +44,9 @@
 <tr>
 <td width="100%" valign="top">
 <img src="assets/profile/grid.jpg" width="72" align="right" alt="两页带有不同墨迹的纸">
-<strong>05 · <a href="https://github.com/Ethereal-Space-one/grid-browser">Grid Browser</a></strong><br>
-在原页之间比对资料，保存带出处的判断。<br>
-<a href="https://github.com/Ethereal-Space-one/grid-browser/blob/v0.2.2/docs/TRY_GRID_0.2.2.md">v0.2.2 验收指南</a> · <a href="https://github.com/Ethereal-Space-one/grid-browser/releases/tag/v0.2.2">v0.2.2 Apple 芯片预发行</a> · <a href="https://github.com/Ethereal-Space-one/grid-browser/blob/main/PLAN.md">产品方向</a>
+<strong>05 · <a href="https://github.com/Ethereal-Space-one/grid-browser">Grid Explore</a></strong><br>
+搜索资料、阅读原文，由你决定下一步查什么。<br>
+<a href="https://github.com/Ethereal-Space-one/grid-browser/blob/v0.3.0-explore.1/prototypes/electron-m0/README.explore.md">源码试用指南</a> · <a href="https://github.com/Ethereal-Space-one/grid-browser/releases/tag/v0.3.0-explore.1">Apple 芯片预览版</a> · <a href="https://github.com/Ethereal-Space-one/grid-browser/tree/explore">开发分支</a>
 </td>
 </tr>
 </table>
